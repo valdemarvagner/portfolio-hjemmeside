@@ -4,6 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "build": "sass --style=compressed --no-source-map css/styles.scss css/styles.css",
     "setup": "npm install && npm run sass",
     "sass": "sass --watch --update --style=compressed css:css"
   },

@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>The Herd Report | Korsgaard Copenhagen</title>
+    <meta
+      name="description"
+      content="The Herd Report: et selvstændigt udviklet World of Warcraft-addon med sociale funktioner, medlemsprofiler og achievements i én tematisk brugergrænseflade.">
+    <meta name="author" content="Valdemar Korsgaard">
+    <meta name="theme-color" content="#5A0C17">
+    <link
+      rel="canonical"
+      href="https://korsgaardcopenhagen.dk/herd-report.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="da_DK">
+    <meta property="og:site_name" content="Korsgaard Copenhagen">
+    <meta
+      property="og:title"
+      content="The Herd Report | Korsgaard Copenhagen">
+    <meta
+      property="og:description"
+      content="The Herd Report: et selvstændigt udviklet World of Warcraft-addon med sociale funktioner, medlemsprofiler og achievements i én tematisk brugergrænseflade.">
+    <meta
+      property="og:url"
+      content="https://korsgaardcopenhagen.dk/herd-report.html">
+    <meta
+      property="og:image"
+      content="https://korsgaardcopenhagen.dk/assets/images/herd-share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta
+      property="og:image:alt"
+      content="The Herd Reports guild-interface med medlemsoplysninger, statistikker og en træramme med horn.">
+    <link rel="icon" href="assets/icons/favicon.png" type="image/png">
+    <link
+      rel="preload"
+      href="assets/fonts/archivo.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin>
+    <link
+      rel="preload"
+      href="assets/fonts/quicksand.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+  </head>
+  <body class="inner-page case-page case-page--herd">
+    <a class="skip-link" href="#indhold">Spring til indhold</a>
+    <header class="site-header">
+      <div class="page-width header-inner">
+        <a
+          class="brand"
+          href="index.html"
+          aria-label="Korsgaard Copenhagen – Forside"
+        >
+          <img
+            class="brand-dark"
+            src="assets/icons/logo-dark.svg"
+            width="182"
+            height="31"
+            alt="">
+          <img
+            class="brand-light"
+            src="assets/icons/logo-nav-light.svg"
+            width="203"
+            height="35"
+            alt="">
+        </a>
+        <div class="header-controls">
+          <nav class="desktop-nav" aria-label="Hovednavigation">
+            <a href="projekter.html" aria-current="location">Projekter</a>
+            <a href="om-korsgaard.html">Korsgaard</a>
+            <a href="kontakt.html">Kontakt</a>
+          </nav>
+          <details class="language-switch">
+            <summary aria-label="Skift sprog, nuværende sprog: dansk">
+              <span class="language-label" aria-hidden="true"
+                >DK<span class="icon icon--globe"></span
+              ></span>
+            </summary>
+            <nav class="language-options" aria-label="Sprog">
+              <a href="en/herd-report.html" lang="en"
+                ><span class="language-label"
+                  >EN<span
+                    class="icon icon--globe"
+                    aria-hidden="true"
+                  ></span></span
+                ><span class="visually-hidden"> – English</span></a
+              >
+            </nav>
+          </details>
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Åbn menu"
+            aria-expanded="false"
+            aria-controls="mobilmenu"
+            hidden
+          >
+            <span class="icon icon--menu" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <dialog class="mobile-menu" id="mobilmenu" aria-label="Mobilnavigation">
+      <div class="page-width menu-heading">
+        <a
+          class="brand"
+          href="index.html"
+          aria-label="Korsgaard Copenhagen – Forside"
+          ><img src="assets/icons/logo-dark.svg" width="182" height="31" alt=""></a>
+        <div class="menu-controls">
+          <details class="language-switch">
+            <summary aria-label="Skift sprog, nuværende sprog: dansk">
+              <span class="language-label" aria-hidden="true"
+                >DK<span class="icon icon--globe"></span
+              ></span>
+            </summary>
+            <nav class="language-options" aria-label="Sprog">
+              <a href="en/herd-report.html" lang="en"
+                ><span class="language-label"
+                  >EN<span
+                    class="icon icon--globe"
+                    aria-hidden="true"
+                  ></span></span
+                ><span class="visually-hidden"> – English</span></a
+              >
+            </nav>
+          </details>
+          <button class="menu-close" type="button" aria-label="Luk menu">
+            <span class="icon icon--close" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+      <nav
+        class="page-width mobile-menu-links"
+        aria-label="Hovednavigation på mobil"
+      >
+        <a href="index.html">Forside</a>
+        <a href="projekter.html" aria-current="location">Projekter</a>
+        <a href="om-korsgaard.html">Korsgaard</a>
+        <a href="kontakt.html">Kontakt</a>
+      </nav>
+    </dialog>
+    <main id="indhold" tabindex="-1">
+      <div class="case-title"><h1>The Herd Report</h1></div>
+      <div class="herd-hero page-width">
+        <picture
+          ><source
+            media="(min-width: 1024px)"
+            srcset="
+              assets/images/case-herd-hero-desktop-480.webp   480w,
+              assets/images/case-herd-hero-desktop-960.webp   960w,
+              assets/images/case-herd-hero-desktop-1320.webp 1320w
+            "
+            sizes="(min-width: 1440px) 1320px, calc(100vw - 48px)">
+          <img
+            src="assets/images/case-herd-guild-1600.webp"
+            srcset="
+              assets/images/case-herd-guild-480.webp   480w,
+              assets/images/case-herd-guild-960.webp   960w,
+              assets/images/case-herd-guild-1600.webp 1600w
+            "
+            sizes="(min-width: 1440px) 1320px, calc(100vw - 48px)"
+            width="2032"
+            height="1644"
+            alt="The Herd Reports guild-interface med medlemsoplysninger, statistikker og en træramme med horn."
+            fetchpriority="high"
+            decoding="async"></picture>
+      </div>
+      <section
+        class="case-intro herd-intro page-width"
+        aria-labelledby="herd-intro-title"
+      >
+        <h2 id="herd-intro-title">Et fællesskab ud over spillet</h2>
+        <div class="case-intro-text">
+          <p>
+            The Herd Report er et selvstændigt udviklet addon til World of
+            Warcraft, skabt til guilden The Mulgore Moos.
+          </p>
+          <p>
+            Projektet samler sociale funktioner, medlemsprofiler, statistikker
+            og achievements i én tematisk brugergrænseflade.
+          </p>
+        </div>
+      </section>
+      <section
+        class="herd-gallery page-width"
+        aria-label="Screenshots af addonets brugergrænseflade"
+      >
+        <div class="herd-gallery-row herd-gallery-row--flush">
+          <img
+            src="assets/images/case-herd-pvp-1600.webp"
+            srcset="
+              assets/images/case-herd-pvp-480.webp   480w,
+              assets/images/case-herd-pvp-960.webp   960w,
+              assets/images/case-herd-pvp-1600.webp 1600w
+            "
+            sizes="(min-width: 1440px) 660px, (min-width: 1024px) 46vw, calc(100vw - 48px)"
+            width="2032"
+            height="1644"
+            alt="The Herd Reports PvP-interface med ranglister og statistikker."
+            loading="lazy"
+            decoding="async"><img
+            src="assets/images/case-herd-fishing-1600.webp"
+            srcset="
+              assets/images/case-herd-fishing-480.webp   480w,
+              assets/images/case-herd-fishing-960.webp   960w,
+              assets/images/case-herd-fishing-1600.webp 1600w
+            "
+            sizes="(min-width: 1440px) 660px, (min-width: 1024px) 46vw, calc(100vw - 48px)"
+            width="2032"
+            height="1644"
+            alt="The Herd Reports fishing-interface med medlemsstatistikker."
+            loading="lazy"
+            decoding="async">
+        </div>
+        <div class="herd-gallery-row">
+          <img
+            src="assets/images/case-herd-leaderboard-1600.webp"
+            srcset="
+              assets/images/case-herd-leaderboard-480.webp   480w,
+              assets/images/case-herd-leaderboard-960.webp   960w,
+              assets/images/case-herd-leaderboard-1600.webp 1600w
+            "
+            sizes="(min-width: 1440px) 660px, (min-width: 1024px) 46vw, calc(100vw - 48px)"
+            width="2032"
+            height="1644"
+            alt="The Herd Reports achievement-rangliste."
+            loading="lazy"
+            decoding="async"><img
+            src="assets/images/case-herd-achievements-1600.webp"
+            srcset="
+              assets/images/case-herd-achievements-480.webp   480w,
+              assets/images/case-herd-achievements-960.webp   960w,
+              assets/images/case-herd-achievements-1600.webp 1600w
+            "
+            sizes="(min-width: 1440px) 660px, (min-width: 1024px) 46vw, calc(100vw - 48px)"
+            width="2032"
+            height="1644"
+            alt="The Herd Reports achievement-interface med fælles målsætninger."
+            loading="lazy"
+            decoding="async">
+        </div>
+      </section>
+      <section
+        class="herd-concept page-width"
+        aria-labelledby="herd-concept-title"
+      >
+        <div>
+          <h2 id="herd-concept-title">Et digitalt samlingspunkt</h2>
+          <div class="herd-concept-copy">
+            <p>
+              Konceptet bag The Herd Report er at udvide den sociale oplevelse i
+              World of Warcraft.
+            </p>
+            <p>
+              Gennem personlige karakterprofiler, fælles målsætninger og
+              funktioner til videndeling samler produktet forskellige aspekter
+              af guildens fællesskab i ét digitalt univers
+            </p>
+          </div>
+        </div>
+      </section>
+      <section
+        class="herd-identity page-width"
+        aria-labelledby="herd-identity-title"
+      >
+        <div class="herd-identity-copy">
+          <h2 id="herd-identity-title">En identitet med karakter</h2>
+          <p>
+            Den visuelle identitet tager afsæt i Tauren-kulturens
+            fantasyunivers. Varme jordfarver, gyldne detaljer, organiske former
+            og materialeinspirerede teksturer skaber et karakteristisk
+            formsprog, der visuelt knytter produktet til spillets verden.
+          </p>
+        </div>
+        <div class="herd-identity-image">
+          <img
+            src="assets/images/case-herd-faces-1600.webp"
+            srcset="
+              assets/images/case-herd-faces-480.webp   480w,
+              assets/images/case-herd-faces-960.webp   960w,
+              assets/images/case-herd-faces-1600.webp 1600w
+            "
+            sizes="(min-width: 1440px) 660px, (min-width: 1024px) 46vw, calc(100vw - 48px)"
+            width="2032"
+            height="1644"
+            alt="Faces of the Herd-interface med illustrerede Tauren-karakterprofiler."
+            loading="lazy"
+            decoding="async">
+        </div>
+      </section>
+      <div class="page-width">
+        <ul class="case-palette herd-palette" aria-label="Casens farvepalette">
+          <li>
+            <span class="case-swatch herd-swatch--0" aria-hidden="true"></span
+            ><span>#1E1712</span>
+          </li>
+          <li>
+            <span class="case-swatch herd-swatch--1" aria-hidden="true"></span
+            ><span>#3B1B0D</span>
+          </li>
+          <li>
+            <span class="case-swatch herd-swatch--2" aria-hidden="true"></span
+            ><span>#551B0D</span>
+          </li>
+          <li>
+            <span class="case-swatch herd-swatch--3" aria-hidden="true"></span
+            ><span>#FDD77E</span>
+          </li>
+        </ul>
+      </div>
+      <section class="herd-ai page-width" aria-labelledby="herd-ai-title">
+        <h2 id="herd-ai-title">AI som kreativt og teknisk værktøj</h2>
+        <p>
+          Kunstig intelligens har fungeret som et assisterende værktøj i
+          udviklingen af The Herd Report. Projektet illustrerer, hvordan AI kan
+          anvendes til at omsætte kreative koncepter og funktionelle idéer til
+          et digitalt produkt, samtidig med at jeg som projektansvarlig
+          definerer den overordnede retning og produktets identitet.
+        </p>
+      </section>
+      <section class="case-related page-width" aria-label="Andre projekter">
+        <article class="case-related-card case-related-card--linked">
+          <a
+            class="case-related-link"
+            href="dmju.html"
+            aria-labelledby="related-dmju"
+            ><span class="case-related-direction" aria-hidden="true"
+              >← FORRIGE PROJEKT</span
+            >
+            <div class="case-related-image">
+              <img
+                src="assets/images/dmju-960.webp"
+                srcset="
+                  assets/images/dmju-480.webp   480w,
+                  assets/images/dmju-960.webp   960w,
+                  assets/images/dmju-1600.webp 1600w
+                "
+                sizes="(min-width: 1440px) 650px, (min-width: 1024px) 45vw, calc(100vw - 48px)"
+                width="1600"
+                height="1388"
+                loading="lazy"
+                decoding="async"
+                alt="Skærmmockup af Dansk Modeljernbane Unions website.">
+              <p class="case-related-tag">Fiktiv case · Studieprojekt</p>
+            </div>
+            <h2 id="related-dmju">Dansk Modeljernbane Union</h2>
+            <p class="project-meta">
+              UX REDESIGN · UI DESIGN · INFORMATIONSARKITEKTUR
+            </p>
+          </a>
+        </article>
+        <article class="case-related-card case-related-card--linked">
+          <a
+            class="case-related-link"
+            href="braunstein.html"
+            aria-labelledby="related-braunstein"
+            ><span class="case-related-direction" aria-hidden="true"
+              >NÆSTE PROJEKT →</span
+            >
+            <div class="case-related-image">
+              <img
+                src="assets/images/braunstein-960.webp"
+                srcset="
+                  assets/images/braunstein-480.webp   480w,
+                  assets/images/braunstein-960.webp   960w,
+                  assets/images/braunstein-1600.webp 1600w
+                "
+                sizes="(min-width: 1440px) 650px, (min-width: 1024px) 45vw, calc(100vw - 48px)"
+                width="1600"
+                height="1200"
+                loading="lazy"
+                decoding="async"
+                alt="Braunstein-plakat i en belyst ramme – mockup.">
+              <p class="case-related-tag">Fiktiv case · Studieprojekt</p>
+            </div>
+            <h2 id="related-braunstein">Braunstein</h2>
+            <p class="project-meta">
+              WEBDESIGN · VISUEL KOMMUNIKATION · KONCEPTUDVIKLING
+            </p>
+          </a>
+        </article>
+      </section>
+    </main>
+    <footer class="site-footer" id="kontaktoplysninger">
+      <div class="page-width">
+        <div class="footer-top">
+          <div class="footer-contact">
+            <p class="footer-name">KORSGAARD COPENHAGEN</p>
+            <p>Valdemar Korsgaard</p>
+            <div class="contact-details">
+              <a class="phone" href="tel:+4523985132">Tlf. 23 98 51 32</a
+              ><a href="mailto:contact@korsgaardcopenhagen.dk"
+                >contact@korsgaardcopenhagen.dk</a
+              ><a
+                class="linkedin"
+                href="https://www.linkedin.com/in/valdemar-korsgaard-056178453/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Linkedin<span class="visually-hidden">
+                  (åbner i en ny fane)</span
+                ></a
+              >
+            </div>
+          </div>
+          <nav class="footer-nav" aria-label="Footernavigation">
+            <a href="index.html">Forside</a>
+            <a href="projekter.html" aria-current="location">Projekter</a>
+            <a href="om-korsgaard.html">Korsgaard</a>
+            <a href="kontakt.html">Kontakt</a>
+          </nav>
+        </div>
+        <img
+          class="footer-logo"
+          src="assets/icons/logo-light.svg"
+          width="342"
+          height="49"
+          alt="Korsgaard Copenhagen"
+          loading="lazy">
+        <div class="footer-bottom">
+          <p>© 2026 Valdemar Korsgaard</p>
+          <a href="mailto:contact@korsgaardcopenhagen.dk">Kontakt mig</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

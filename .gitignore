@@ -1,4 +1,9 @@
 .idea
 node_modules
-css/*.css
 css/*.css.map
+.DS_Store
+/vendor/
+/.env
+/.env.*
+/contact.local.php
+/korsgaard-private/

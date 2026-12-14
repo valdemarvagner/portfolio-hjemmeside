@@ -1,23 +1,554 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="da">
-<head>
-	<meta charset="utf-8">
-	
-	<title>Sigende titel</title>
-	
-	<meta name="robots" content="All">
-	<meta name="author" content="Udgiver">
-	<meta name="copyright" content="Information om copyright">
-	
-	<link href="css/styles.css" rel="stylesheet" type="text/css">
-	
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-</head>
-
-<body>
-
-
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-</body>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Korsgaard Copenhagen | Digital Design Studio</title>
+    <meta
+      name="description"
+      content="Korsgaard Copenhagen – Valdemar Korsgaards portfolio med visuel identitet, digitalt design og udvalgte studieprojekter.">
+    <meta name="author" content="Valdemar Korsgaard">
+    <meta name="theme-color" content="#5A0C17">
+    <link rel="canonical" href="https://korsgaardcopenhagen.dk/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="da_DK">
+    <meta property="og:site_name" content="Korsgaard Copenhagen">
+    <meta
+      property="og:title"
+      content="Korsgaard Copenhagen | Digital Design Studio">
+    <meta
+      property="og:description"
+      content="Korsgaard Copenhagen – Valdemar Korsgaards portfolio med visuel identitet, digitalt design og udvalgte studieprojekter.">
+    <meta property="og:url" content="https://korsgaardcopenhagen.dk/">
+    <meta
+      property="og:image"
+      content="https://korsgaardcopenhagen.dk/assets/images/home-share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta
+      property="og:image:alt"
+      content="Butiksfacade med Korsgaard Copenhagens visuelle identitet">
+    <link rel="icon" href="assets/icons/favicon.png" type="image/png">
+    <link
+      rel="preload"
+      href="assets/fonts/archivo.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin>
+    <link
+      rel="preload"
+      href="assets/fonts/quicksand.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+  </head>
+  <body class="home-page">
+    <a class="skip-link" href="#indhold">Spring til indhold</a>
+    <header class="site-header site-header--hero">
+      <div class="page-width header-inner">
+        <a
+          class="brand"
+          href="index.html"
+          aria-label="Korsgaard Copenhagen – Forside"
+          aria-current="page"
+        >
+          <img
+            class="brand-dark"
+            src="assets/icons/logo-dark.svg"
+            width="182"
+            height="31"
+            alt="">
+          <img
+            class="brand-light"
+            src="assets/icons/logo-nav-light.svg"
+            width="203"
+            height="35"
+            alt="">
+        </a>
+        <div class="header-controls">
+          <nav class="desktop-nav" aria-label="Hovednavigation">
+            <a href="projekter.html">Projekter</a>
+            <a href="om-korsgaard.html">Korsgaard</a>
+            <a href="kontakt.html">Kontakt</a>
+          </nav>
+          <details class="language-switch">
+            <summary aria-label="Skift sprog, nuværende sprog: dansk">
+              <span class="language-label" aria-hidden="true"
+                >DK<span class="icon icon--globe"></span
+              ></span>
+            </summary>
+            <nav class="language-options" aria-label="Sprog">
+              <a href="en/index.html" lang="en"
+                ><span class="language-label"
+                  >EN<span
+                    class="icon icon--globe"
+                    aria-hidden="true"
+                  ></span></span
+                ><span class="visually-hidden"> – English</span></a
+              >
+            </nav>
+          </details>
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Åbn menu"
+            aria-expanded="false"
+            aria-controls="mobilmenu"
+            hidden
+          >
+            <span class="icon icon--menu" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <dialog class="mobile-menu" id="mobilmenu" aria-label="Mobilnavigation">
+      <div class="page-width menu-heading">
+        <a
+          class="brand"
+          href="index.html"
+          aria-label="Korsgaard Copenhagen – Forside"
+          ><img src="assets/icons/logo-dark.svg" width="182" height="31" alt=""></a>
+        <div class="menu-controls">
+          <details class="language-switch">
+            <summary aria-label="Skift sprog, nuværende sprog: dansk">
+              <span class="language-label" aria-hidden="true"
+                >DK<span class="icon icon--globe"></span
+              ></span>
+            </summary>
+            <nav class="language-options" aria-label="Sprog">
+              <a href="en/index.html" lang="en"
+                ><span class="language-label"
+                  >EN<span
+                    class="icon icon--globe"
+                    aria-hidden="true"
+                  ></span></span
+                ><span class="visually-hidden"> – English</span></a
+              >
+            </nav>
+          </details>
+          <button class="menu-close" type="button" aria-label="Luk menu">
+            <span class="icon icon--close" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+      <nav
+        class="page-width mobile-menu-links"
+        aria-label="Hovednavigation på mobil"
+      >
+        <a href="index.html" aria-current="page">Forside</a>
+        <a href="projekter.html">Projekter</a>
+        <a href="om-korsgaard.html">Korsgaard</a>
+        <a href="kontakt.html">Kontakt</a>
+      </nav>
+    </dialog>
+    <main id="indhold" tabindex="-1">
+      <section class="hero" aria-labelledby="hero-title">
+        <img
+          src="assets/images/home-hero-1920.webp"
+          srcset="
+            assets/images/home-hero-480.webp   480w,
+            assets/images/home-hero-960.webp   960w,
+            assets/images/home-hero-1440.webp 1440w,
+            assets/images/home-hero-1920.webp 1920w,
+            assets/images/home-hero-2560.webp 2560w
+          "
+          sizes="100vw"
+          width="4000"
+          height="3000"
+          alt="Butiksfacade med bordeauxrød indgang og Korsgaard Copenhagens visuelle identitet."
+          fetchpriority="high"
+          decoding="async">
+        <div class="hero-caption page-width">
+          <h1 id="hero-title">Digital Design Studio</h1>
+          <p lang="en">Precision<br>Craftsmanship<br>Identity</p>
+        </div>
+      </section>
+      <section class="home-intro page-width" aria-labelledby="creative-title">
+        <div>
+          <h2 id="creative-title" lang="en">Creative by Nature</h2>
+          <p>
+            Korsgaard Copenhagen forener æstetik, funktionalitet og kreativitet
+            i visuelle og digitale designløsninger.
+          </p>
+        </div>
+      </section>
+      <section class="home-projects" aria-labelledby="projects-title">
+        <h2 id="projects-title" class="page-width">Udvalgte Projekter</h2>
+        <div class="project-showcase page-width" data-project-showcase>
+          <div class="showcase-window">
+            <div class="showcase-track">
+              <article class="showcase-panel" id="home-project-sks">
+                <a
+                  class="showcase-link"
+                  href="sks.html"
+                  aria-labelledby="home-title-sks"
+                  aria-describedby="home-type-sks"
+                >
+                  <div class="showcase-image">
+                    <img
+                      src="assets/images/home-sks-1600.webp"
+                      srcset="
+                        assets/images/home-sks-480.webp   480w,
+                        assets/images/home-sks-960.webp   960w,
+                        assets/images/home-sks-1600.webp 1600w
+                      "
+                      sizes="(min-width: 1440px) 900px, (min-width: 1024px) 70vw, calc(100vw - 48px)"
+                      width="4000"
+                      height="3000"
+                      alt="SKS-identitet på et lysskilt på en betonfacade – mockup."
+                      loading="lazy"
+                      decoding="async">
+                  </div>
+                  <span class="showcase-k" aria-hidden="true"
+                    ><img
+                      src="assets/icons/home-project-k.svg"
+                      width="26"
+                      height="26"
+                      alt=""></span>
+                  <span class="showcase-short" aria-hidden="true">SKS</span>
+                  <div class="showcase-info">
+                    <h3 id="home-title-sks">
+                      Studenternes Kunstforening Sjælland
+                    </h3>
+                    <p>Kunst uden filter</p>
+                  </div>
+                  <span
+                    class="showcase-arrow icon icon--external"
+                    aria-hidden="true"
+                  ></span>
+                </a>
+                <p class="showcase-type" id="home-type-sks">
+                  Fiktiv case · Studieprojekt
+                </p>
+              </article>
+              <article class="showcase-panel" id="home-project-dmju">
+                <a
+                  class="showcase-link"
+                  href="dmju.html"
+                  aria-labelledby="home-title-dmju"
+                  aria-describedby="home-type-dmju"
+                >
+                  <div class="showcase-image">
+                    <img
+                      src="assets/images/home-dmju-1600.webp"
+                      srcset="
+                        assets/images/home-dmju-480.webp   480w,
+                        assets/images/home-dmju-960.webp   960w,
+                        assets/images/home-dmju-1600.webp 1600w
+                      "
+                      sizes="(min-width: 1440px) 900px, (min-width: 1024px) 70vw, calc(100vw - 48px)"
+                      width="4096"
+                      height="3552"
+                      alt="Skærmmockup af Dansk Modeljernbane Unions hjemmeside."
+                      loading="lazy"
+                      decoding="async">
+                  </div>
+                  <span class="showcase-k" aria-hidden="true"
+                    ><img
+                      src="assets/icons/home-project-k.svg"
+                      width="26"
+                      height="26"
+                      alt=""></span>
+                  <span class="showcase-short" aria-hidden="true">DMJU</span>
+                  <div class="showcase-info">
+                    <h3 id="home-title-dmju">Dansk Modeljernbane Union</h3>
+                    <p>På rette spor</p>
+                  </div>
+                  <span
+                    class="showcase-arrow icon icon--external"
+                    aria-hidden="true"
+                  ></span>
+                </a>
+                <p class="showcase-type" id="home-type-dmju">
+                  Fiktiv case · Studieprojekt
+                </p>
+              </article>
+              <article class="showcase-panel" id="home-project-herd">
+                <a
+                  class="showcase-link"
+                  href="herd-report.html"
+                  aria-labelledby="home-title-herd"
+                  aria-describedby="home-type-herd"
+                >
+                  <div class="showcase-image">
+                    <img
+                      src="assets/images/home-herd-1524.webp"
+                      srcset="
+                        assets/images/home-herd-480.webp   480w,
+                        assets/images/home-herd-960.webp   960w,
+                        assets/images/home-herd-1524.webp 1524w
+                      "
+                      sizes="(min-width: 1440px) 900px, (min-width: 1024px) 70vw, calc(100vw - 48px)"
+                      width="1524"
+                      height="1048"
+                      alt="The Herd Reports spilinterface med horn, mørkt træ og gyldne detaljer."
+                      loading="lazy"
+                      decoding="async">
+                  </div>
+                  <span class="showcase-k" aria-hidden="true"
+                    ><img
+                      src="assets/icons/home-project-k.svg"
+                      width="26"
+                      height="26"
+                      alt=""></span>
+                  <span class="showcase-short" aria-hidden="true"
+                    >The Herd Report</span
+                  >
+                  <div class="showcase-info">
+                    <h3 id="home-title-herd">The Herd Report</h3>
+                    <p>Mere end et spil</p>
+                  </div>
+                  <span
+                    class="showcase-arrow icon icon--external"
+                    aria-hidden="true"
+                  ></span>
+                </a>
+                <p class="showcase-type" id="home-type-herd">Eget projekt</p>
+              </article>
+              <article class="showcase-panel" id="home-project-braunstein">
+                <a
+                  class="showcase-link"
+                  href="braunstein.html"
+                  aria-labelledby="home-title-braunstein"
+                  aria-describedby="home-type-braunstein"
+                >
+                  <div class="showcase-image">
+                    <img
+                      src="assets/images/home-braunstein-1600.webp"
+                      srcset="
+                        assets/images/home-braunstein-480.webp   480w,
+                        assets/images/home-braunstein-960.webp   960w,
+                        assets/images/home-braunstein-1600.webp 1600w
+                      "
+                      sizes="(min-width: 1440px) 900px, (min-width: 1024px) 70vw, calc(100vw - 48px)"
+                      width="4000"
+                      height="3000"
+                      alt="Braunstein-koncept vist på en belyst plakat med en mockup af hjemmesiden."
+                      loading="lazy"
+                      decoding="async">
+                  </div>
+                  <span class="showcase-k" aria-hidden="true"
+                    ><img
+                      src="assets/icons/home-project-k.svg"
+                      width="26"
+                      height="26"
+                      alt=""></span>
+                  <span class="showcase-short" aria-hidden="true"
+                    >Braunstein</span
+                  >
+                  <div class="showcase-info">
+                    <h3 id="home-title-braunstein">Braunstein</h3>
+                    <p>Håndværk i hver detalje</p>
+                  </div>
+                  <span
+                    class="showcase-arrow icon icon--external"
+                    aria-hidden="true"
+                  ></span>
+                </a>
+                <p class="showcase-type" id="home-type-braunstein">
+                  Fiktiv case · Studieprojekt
+                </p>
+              </article>
+            </div>
+          </div>
+          <div
+            class="showcase-choices"
+            role="group"
+            aria-label="Vælg projekt"
+            hidden
+          >
+            <button
+              type="button"
+              class="showcase-choice"
+              aria-controls="home-project-sks"
+              aria-pressed="false"
+            >
+              Studenternes Kunstforening Sjælland</button
+            ><button
+              type="button"
+              class="showcase-choice"
+              aria-controls="home-project-dmju"
+              aria-pressed="false"
+            >
+              Dansk Modeljernbane Union</button
+            ><button
+              type="button"
+              class="showcase-choice"
+              aria-controls="home-project-herd"
+              aria-pressed="false"
+            >
+              The Herd Report</button
+            ><button
+              type="button"
+              class="showcase-choice"
+              aria-controls="home-project-braunstein"
+              aria-pressed="false"
+            >
+              Braunstein
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="contact-cta" aria-labelledby="cta-title">
+        <div class="page-width">
+          <h2 id="cta-title">Gode idéer starter<br>med en samtale</h2>
+          <p>
+            Har du et spændende projekt, en kreativ udfordring eller en mulighed
+            for samarbejde? Jeg er altid åben for nye perspektiver.
+          </p>
+          <a
+            class="pill pill--outline"
+            href="mailto:contact@korsgaardcopenhagen.dk"
+            >Lad os tale sammen
+            <span class="icon icon--chevron" aria-hidden="true"></span
+          ></a>
+        </div>
+      </section>
+      <section class="marquee-section" aria-label="Designområder">
+        <div class="marquee">
+          <div class="marquee-track">
+            <div class="marquee-copy">
+              <span>VISUEL IDENTITET</span
+              ><img
+                src="assets/icons/home-marquee-k.svg"
+                width="24"
+                height="25"
+                alt=""><span>DIGITALT DESIGN</span
+              ><img
+                src="assets/icons/home-marquee-k.svg"
+                width="24"
+                height="25"
+                alt=""><span>BRANDING</span
+              ><img
+                src="assets/icons/home-marquee-k.svg"
+                width="24"
+                height="25"
+                alt=""><span>KONCEPTUDVIKLING</span
+              ><img
+                src="assets/icons/home-marquee-k.svg"
+                width="24"
+                height="25"
+                alt=""><span>DESIGN</span
+              ><img
+                src="assets/icons/home-marquee-k.svg"
+                width="24"
+                height="25"
+                alt=""><span>IMPLEMENTERING</span
+              ><img
+                src="assets/icons/home-marquee-k.svg"
+                width="24"
+                height="25"
+                alt=""><span>TYPOGRAFI</span
+              ><img
+                src="assets/icons/home-marquee-k.svg"
+                width="24"
+                height="25"
+                alt=""><span>KOMPOSITION</span
+              ><img
+                src="assets/icons/home-marquee-k.svg"
+                width="24"
+                height="25"
+                alt=""><span>INTERAKTION</span
+              ><img
+                src="assets/icons/home-marquee-k.svg"
+                width="24"
+                height="25"
+                alt="">
+            </div>
+            <div class="marquee-copy" aria-hidden="true">
+              <span>VISUEL IDENTITET</span
+              ><img
+                src="assets/icons/home-marquee-k.svg"
+                width="24"
+                height="25"
+                alt=""><span>DIGITALT DESIGN</span
+              ><img
+                src="assets/icons/home-marquee-k.svg"
+                width="24"
+                height="25"
+                alt=""><span>BRANDING</span
+              ><img
+                src="assets/icons/home-marquee-k.svg"
+                width="24"
+                height="25"
+                alt=""><span>KONCEPTUDVIKLING</span
+              ><img
+                src="assets/icons/home-marquee-k.svg"
+                width="24"
+                height="25"
+                alt=""><span>DESIGN</span
+              ><img
+                src="assets/icons/home-marquee-k.svg"
+                width="24"
+                height="25"
+                alt=""><span>IMPLEMENTERING</span
+              ><img
+                src="assets/icons/home-marquee-k.svg"
+                width="24"
+                height="25"
+                alt=""><span>TYPOGRAFI</span
+              ><img
+                src="assets/icons/home-marquee-k.svg"
+                width="24"
+                height="25"
+                alt=""><span>KOMPOSITION</span
+              ><img
+                src="assets/icons/home-marquee-k.svg"
+                width="24"
+                height="25"
+                alt=""><span>INTERAKTION</span
+              ><img
+                src="assets/icons/home-marquee-k.svg"
+                width="24"
+                height="25"
+                alt="">
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer" id="kontaktoplysninger">
+      <div class="page-width">
+        <div class="footer-top">
+          <div class="footer-contact">
+            <p class="footer-name">KORSGAARD COPENHAGEN</p>
+            <p>Valdemar Korsgaard</p>
+            <div class="contact-details">
+              <a class="phone" href="tel:+4523985132">Tlf. 23 98 51 32</a
+              ><a href="mailto:contact@korsgaardcopenhagen.dk"
+                >contact@korsgaardcopenhagen.dk</a
+              ><a
+                class="linkedin"
+                href="https://www.linkedin.com/in/valdemar-korsgaard-056178453/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Linkedin<span class="visually-hidden">
+                  (åbner i en ny fane)</span
+                ></a
+              >
+            </div>
+          </div>
+          <nav class="footer-nav" aria-label="Footernavigation">
+            <a href="index.html" aria-current="page">Forside</a>
+            <a href="projekter.html">Projekter</a>
+            <a href="om-korsgaard.html">Korsgaard</a>
+            <a href="kontakt.html">Kontakt</a>
+          </nav>
+        </div>
+        <img
+          class="footer-logo"
+          src="assets/icons/logo-light.svg"
+          width="342"
+          height="49"
+          alt="Korsgaard Copenhagen"
+          loading="lazy">
+        <div class="footer-bottom">
+          <p>© 2026 Valdemar Korsgaard</p>
+          <a href="mailto:contact@korsgaardcopenhagen.dk">Kontakt mig</a>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>
